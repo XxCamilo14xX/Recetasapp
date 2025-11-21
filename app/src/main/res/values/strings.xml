@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Recetasapp</string>
+    <string name="recipe_image">Imagen de receta</string>
+</resources>
